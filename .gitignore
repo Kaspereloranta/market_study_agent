@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Data & reports
+data/
+reports/
+artifacts/
+
+# OS
+Thumbs.db
+*.log
