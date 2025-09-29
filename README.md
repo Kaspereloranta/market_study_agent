@@ -57,6 +57,10 @@ ruff check src; mypy src; pytest -q
 
 See `src/agents/` and `src/pipeline/` for details.
 
+### Diagrams
+- Info flow: `docs/diagrams/agent_flow.md` (Mermaid)
+- Sequence: `docs/diagrams/agent_sequence.md` (Mermaid)
+
 ## Notes
 - Network calls are minimal by default. Replace placeholder web fetching with your data sources.
 - The mock LLM provider allows running without keys for development.
