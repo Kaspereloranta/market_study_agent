@@ -10,28 +10,28 @@ flowchart TD
     end
 
     subgraph P1[Scouting]
-      MS[Market Scout]\nCollect market size & CAGR + evidence
-      DS[Data Steward]\nPersist Evidence JSON by vertical
+      MS["Market Scout<br/>Collect market size & CAGR + evidence"]
+      DS["Data Steward<br/>Persist evidence JSON by vertical"]
     end
 
     subgraph P2[Profiling & Mining]
-      SP[Segment Profiler]\nCluster segments
-      UCM[Use Case Miner]\nVertical-specific use cases
+      SP["Segment Profiler<br/>Cluster segments"]
+      UCM["Use Case Miner<br/>Vertical-specific use cases"]
     end
 
     subgraph P3[Evaluation (Parallel)]
-      CE[Criteria Evaluator]\nScores (0-10 index)
-      CA[Competitive Analyst]\nLandscape & gaps
-      FM[Financial Modeler]\nTAM/SAM/SOM + Y1 revenue
+      CE["Criteria Evaluator<br/>Scores (0-10 index)"]
+      CA["Competitive Analyst<br/>Landscape & gaps"]
+      FM["Financial Modeler<br/>TAM/SAM/SOM + Y1 revenue"]
     end
 
     subgraph P4[Knowledge]
-      KI[Knowledge Integrator]\nInternal notes
+      KI["Knowledge Integrator<br/>Internal notes"]
     end
 
     subgraph P5[Synthesis & Reporting]
-      IS[Insight Synthesizer]\nRecommendations
-      RG[Report Generator]\nMarkdown + JSON
+      IS["Insight Synthesizer<br/>Recommendations"]
+      RG["Report Generator<br/>Markdown + JSON"]
     end
 
     OUT[(Reports & Artifacts)]
