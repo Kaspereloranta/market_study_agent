@@ -14,14 +14,14 @@ flowchart TD
       DS["Data Steward<br/>Persist evidence JSON by vertical"]
     end
 
-    subgraph P2[Profiling & Mining]
+  subgraph P2["Profiling and Mining"]
       SP["Segment Profiler<br/>Cluster segments"]
       UCM["Use Case Miner<br/>Vertical-specific use cases"]
     end
 
-    subgraph P3[Evaluation (Parallel)]
+  subgraph P3["Evaluation Parallel"]
       CE["Criteria Evaluator<br/>Scores (0-10 index)"]
-      CA["Competitive Analyst<br/>Landscape & gaps"]
+  CA["Competitive Analyst<br/>Landscape and gaps"]
       FM["Financial Modeler<br/>TAM/SAM/SOM + Y1 revenue"]
     end
 
@@ -29,35 +29,35 @@ flowchart TD
       KI["Knowledge Integrator<br/>Internal notes"]
     end
 
-    subgraph P5[Synthesis & Reporting]
+  subgraph P5["Synthesis and Reporting"]
       IS["Insight Synthesizer<br/>Recommendations"]
       RG["Report Generator<br/>Markdown + JSON"]
     end
 
-    OUT[(Reports & Artifacts)]
+  OUT[(Reports and Artifacts)]
 
     %% Flow
     O --> MS
-    MS -- MarketMetrics + Evidence[] --> DS
+  MS -- MarketMetrics + Evidence --> DS
     DS -- Evidence paths --> O
 
     O --> SP
     O --> UCM
-    SP -- SegmentProfile[] --> O
-    UCM -- UseCase[] --> O
+  SP -- SegmentProfiles --> O
+  UCM -- UseCases --> O
 
     O --> CE
     O --> CA
     O --> FM
-    CE -- ScoringCriteria[] --> O
-    CA -- CompetitiveLandscape[] --> O
-    FM -- FinancialProjection[] --> O
+  CE -- ScoringCriteria --> O
+  CA -- CompetitiveLandscape --> O
+  FM -- FinancialProjections --> O
 
     O --> KI
-    KI -- KnowledgeNote[] --> O
+  KI -- KnowledgeNotes --> O
 
     O --> IS
-    IS -- Insight[] --> O
+  IS -- Insights --> O
 
     O --> RG
     RG -- report.md + study.json --> OUT
